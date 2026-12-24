@@ -141,9 +141,9 @@ def home():
             <div class="student">
                 <div>
                     <span class="label">Student</span>
-                    <span class="name">Muzne Said Ali</span>
+                    <span class="name">Zakia Said Hamis</span>
                 </div>
-                <span class="reg">24/BIT/011</span>
+                <span class="reg">24/BIT/023</span>
             </div>
         </section>
     </main>
